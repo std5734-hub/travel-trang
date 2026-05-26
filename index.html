@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เที่ยวตรัง Amazing Trang</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Tahoma,sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+      background-size:cover;
+      background-position:center;
+      height:400px;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:55px;
+      background:rgba(0,0,0,0.5);
+      padding:20px;
+      border-radius:10px;
+    }
+
+    nav{
+      background:#008cba;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-size:18px;
+      font-weight:bold;
+    }
+
+    section{
+      padding:50px 10%;
+    }
+
+    .places{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 2px 8px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.03);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>เที่ยวตรัง Amazing Trang</h1>
+</header>
+
+<nav>
+  <a href="#about">เกี่ยวกับตรัง</a>
+  <a href="#places">สถานที่ท่องเที่ยว</a>
+  <a href="#contact">ติดต่อ</a>
+</nav>
+
+<section id="about">
+  <h2>เกี่ยวกับจังหวัดตรัง</h2>
+  <br>
+  <p>
+    จังหวัดตรังเป็นจังหวัดท่องเที่ยวทางภาคใต้ที่มีชื่อเสียงด้านทะเลสวย
+    เกาะงดงาม และอาหารพื้นเมือง เช่น หมูย่างเมืองตรัง
+    รวมถึงธรรมชาติที่อุดมสมบูรณ์ทั้งทะเล น้ำตก และภูเขา
+  </p>
+</section>
+
+<section id="places">
+  <h2>สถานที่ท่องเที่ยวยอดนิยม</h2>
+  <br>
+
+  <div class="places">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+      <div class="card-content">
+        <h3>ถ้ำมรกต</h3>
+        <p>
+          แหล่งท่องเที่ยวชื่อดังของตรัง น้ำทะเลสีเขียวมรกต
+          สวยงามและเป็นจุดดำน้ำยอดนิยม
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98">
+      <div class="card-content">
+        <h3>เกาะกระดาน</h3>
+        <p>
+          ชายหาดขาว น้ำทะเลใส เหมาะกับการพักผ่อน
+          และดำน้ำชมปะการัง
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+      <div class="card-content">
+        <h3>หาดปากเมง</h3>
+        <p>
+          ชายหาดชื่อดังของจังหวัดตรัง
+          เหมาะสำหรับชมพระอาทิตย์ตก
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+      <div class="card-content">
+        <h3>วังผาเมฆ</h3>
+        <p>
+          จุดชมวิวทะเลหมอกยอดนิยมของตรัง
+          บรรยากาศสวยงามตลอดปี
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>ติดต่อเรา</h2>
+  <br>
+  <p>Email: traveltrang@gmail.com</p>
+  <p>โทร: 012-345-6789</p>
+</section>
+
+<footer>
+  <p>© 2026 Amazing Trang Travel Website</p>
+</footer>
+
+</body>
+</html>
